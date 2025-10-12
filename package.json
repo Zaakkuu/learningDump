@@ -2,9 +2,7 @@
   "name": "learningdump",
   "version": "1.0.0",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "scripts": {},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Zaakkuu/learningDump.git"
@@ -18,6 +16,8 @@
   "homepage": "https://github.com/Zaakkuu/learningDump#readme",
   "description": "",
   "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^24.7.2",
     "vite": "^7.1.9"
   }
 }
